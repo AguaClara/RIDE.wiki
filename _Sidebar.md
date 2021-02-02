@@ -1,4 +1,4 @@
-## [[Grand Challenges|Grand-Challenges]]
+## [[Grand Challenges|Home]]
 * [[Drinking Water Treatment|Drinking-Water-Treatment]]
 * [[Wastewater Treatment|Wastewater-Treatment]]
 
