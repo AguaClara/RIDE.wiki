@@ -22,6 +22,6 @@ A significant fraction of the global population needs Safe Water on Tap.
 
 
 # Research topics
-The scope of research needed to save our planet and improve the well-being of our neighbors extends well beyond our focus on water. The current research topics represents what we have identified as critical gaps in our knowledge that have the potential to revolution the constraints that we have assumed over the past century of drinking water and wastewater treatment. As the community of 
+The scope of research needed to save our planet and improve the well-being of our neighbors extends well beyond our focus on water. The current research topics represents what we have identified as critical gaps in our knowledge that have the potential to revolution the constraints that we have assumed over the past century of drinking water and wastewater treatment. The research topics will expand as more universities join this effort to rethink, reimagine, and then reinvent how we manage water and wastewater towns and villages.
 * [[Drinking Water Treatment|Drinking-Water-Treatment]]
 * [[Wastewater Treatment|Wastewater-Treatment]]
