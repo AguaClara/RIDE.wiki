@@ -11,12 +11,12 @@ A significant fraction of the global population needs Safe Water on Tap.
 * Aging infrastructure for cities needs to be rehabilitated or replaced 
 
 # Motivating hypotheses
-1. We can develop new and improved solutions fastest by working as a collaborative community where we share freely what we are learning
+1. We can develop new and improved solutions fastest by working as a collaborative community where we share freely what we are learning.
 2. The path to providing more communities with sustainable Safe Water on Tap is to discover the physics of the core drinking water treatment technologies so that we can both begin to optimize the design of those technologies and invent new technologies.
 3. Innovation is accelerated by rapidly deploying the new technologies, evaluating their performance, learning from the plant operators, and then by using that feedback to guide research.
 
 # The Cost of Empirical Design
-* Pilot studies required to assess treatability 
+* Pilot studies are required to assess treatability.
 * No design integration and much less optimization between processes. For example, we don't know how to optimize the design of a flocculator to minimize the filtered water turbidity. 
 * Few physics-based equations that can predict the performance of unit processes given the raw water characteristics.
 
