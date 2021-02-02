@@ -16,6 +16,7 @@ A significant fraction of the global population needs Safe Water on Tap.
 3. Innovation is accelerated by rapidly deploying the new technologies, evaluating their performance, learning from the plant operators, and then by using that feedback to guide research.
 
 # The Cost of Empirical Design
+The current design process for water treatment plant relies on previous designs and a fragmented design approach. Each unit process is treated as independent without a full ability to account for interdependencies. There is no ability to optimize the design and very little ability to predict the impact of changes in raw water quality.
 * Pilot studies are required to assess treatability.
 * No design integration and much less optimization between processes. For example, we don't know how to optimize the design of a flocculator to minimize the filtered water turbidity. 
 * Few physics-based equations that can predict the performance of unit processes given the raw water characteristics.
